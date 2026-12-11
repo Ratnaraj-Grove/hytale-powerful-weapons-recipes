@@ -3,9 +3,9 @@
     "Name": "server.items.Spirit_Calibur.name"
   },
   "DroppedItemAnimation": "Items/Animations/Dropped/Dropped_Diagonal_Left.blockyanim",
-  "Model": "Items/Spirit_Calibur.blockymodel",
-  "Texture": "Items/Spirit_Calibur.png",
-  "Icon": "Icons/ItemsGenerated/Spirit_Calibur.png",
+  "Model": "Items/Spirit_Calibur_Rework.blockymodel",
+  "Texture": "Items/Spirit_Calibur_Rework.png",
+  "Icon": "Icons/ItemsGenerated/Sword_Spirit_Calibur.png",
   "PlayerAnimationsId": "Spirit_Calibur_Animations",
   "Reticle": "DefaultMelee",
   "Quality": "Powerful_Weapons_Quality",
