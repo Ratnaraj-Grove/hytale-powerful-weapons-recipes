@@ -170,19 +170,19 @@
     "Input": [
       {
         "ItemId": "Ingredient_Bar_Adamantite",
-        "Quantity": 30
+        "Quantity": 40
       },
       {
         "ItemId": "Ingredient_Leather_Heavy",
-        "Quantity": 20
+        "Quantity": 30
       },
       {
         "ItemId": "Ingredient_Void_Essence",
-        "Quantity": 50
+        "Quantity": 60
       },
       {
         "ItemId": "Ingredient_Crystal_Void",
-        "Quantity": 10
+        "Quantity": 15
       },
       {
         "ItemId": "Ingredient_Enkindled_Resource",
