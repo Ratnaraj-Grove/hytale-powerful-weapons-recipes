@@ -39,10 +39,10 @@ The new tab is added without conflicting with other mods that also modify the be
 
 #### Blood Moon Daggers
 
-- 30 Adamantite Ingot
-- 20 Heavy Leather
-- 50 Essence of the Void
-- 10 Void Crystal Shards
+- 40 Adamantite Ingot
+- 30 Heavy Leather
+- 60 Essence of the Void
+- 15 Void Crystal Shards
 - 5 Enkindled Sigil
 - 5 Void Heart
 
@@ -57,21 +57,21 @@ The new tab is added without conflicting with other mods that also modify the be
 
 #### Spirit Calibur
 
-- 35 Adamantite Ingot
-- 25 Heavy Leather
+- 40 Adamantite Ingot
+- 30 Heavy Leather
 - 60 Essence of the Void
-- 10 Void Crystal Shards
+- 15 Void Crystal Shards
 - 5 Enkindled Sigil
 - 5 Void Heart
 
 #### Serpent Stone
 
-- 25 Adamantite Ingot
-- 15 Heavy Leather
-- 40 Essence of the Void
-- 8 Void Crystal Shards
-- 4 Enkindled Sigil
-- 4 Void Heart
+- 40 Adamantite Ingot
+- 30 Heavy Leather
+- 60 Essence of the Void
+- 15 Void Crystal Shards
+- 5 Enkindled Sigil
+- 5 Void Heart
 
 #### Zenith
 
