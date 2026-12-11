@@ -9,3 +9,6 @@ items.Weapon_Powerful_Longsword.name = Calibur de l'Esprit
 items.Recipe_Weapon_Powerful_Longsword.description = [TMP] Apprend la recette de <item is="Sword_Spirit_Calibur"/>.
 items.Weapon_Powerful_Katana.name = Zénith
 items.Recipe_Weapon_Powerful_Katana.description = [TMP] Apprend la recette de <item is="Sword_Zenith"/>.
+items.Weapon_Powerful_Serpent_Stone.name = Pierre de Serpent
+items.Recipe_Weapon_Powerful_Serpent_Stone.description = [TMP] Apprend la recette de <item is="Daggers_Serpent_Stone"/>.
+

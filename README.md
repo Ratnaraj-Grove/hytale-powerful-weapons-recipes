@@ -17,7 +17,7 @@ You will need to first install [Shinku's Powerful Weapons](https://www.curseforg
 
 ## Recipes
 
-Recipes are obtainable by defeating the Gobliterator : 5% chance to drop one of the five recipes.
+Recipes are obtainable by defeating the Gobliterator : 5% chance to drop one of the six recipes.
 
 ## Crafting
 
@@ -63,6 +63,15 @@ The new tab is added without conflicting with other mods that also modify the be
 - 10 Void Crystal Shards
 - 5 Enkindled Sigil
 - 5 Void Heart
+
+#### Serpent Stone
+
+- 25 Adamantite Ingot
+- 15 Heavy Leather
+- 40 Essence of the Void
+- 8 Void Crystal Shards
+- 4 Enkindled Sigil
+- 4 Void Heart
 
 #### Zenith
 

@@ -80,6 +80,13 @@
             "Item": {
               "ItemId": "Recipe_Weapon_Powerful_Spear"
             }
+          },
+          {
+            "Type": "Single",
+            "Weight": 20,
+            "Item": {
+              "ItemId": "Recipe_Weapon_Powerful_Serpent_Stone"
+            }
           }
         ]
       }
